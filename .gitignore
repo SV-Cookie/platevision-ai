@@ -1,0 +1,47 @@
+# API keys and environment variables
+.env
+.env.*
+!.env.example
+
+# Python environment and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+
+# Frontend dependencies and builds
+node_modules/
+frontend/dist/
+dist/
+
+# Large datasets and model checkpoints
+dataset/
+checkpoints/
+models/
+
+# Generated experiment results
+outputs/
+
+# Local test images and backups
+test_images/
+backups/
+frontend/backups/
+
+# Temporary files and archives
+*.log
+*.zip
+.DS_Store
+Thumbs.db
+
+# Editor configuration
+.vscode/
+.idea/
+
+# Third-party SAM 3 source repository
+sam3/
+
+# Historical backend backups
+backend/*backup*.py
+backend/*before*.py
