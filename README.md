@@ -22,6 +22,22 @@ The results are marked as **partial** when some recognized foods are missing a m
 
 There are still cases where I have to confirm the food or weight manually. For example, an image might show salmon without making it clear whether it was grilled, baked or fried. I prefer leaving that for review instead of choosing an incorrect record automatically.
 
+## A look at the dashboard
+
+I tested the app with a pasta dish containing penne, cherry tomatoes, mozzarella and herbs. These are screenshots from the working local prototype, not idealised mock-ups.
+
+**1. Food recognition** — Gemini returns a list of foods it identifies from the uploaded photograph. Some labels can overlap (in this example, it listed both *fresh basil* and *herbs*), so the user should review the list.
+
+![PlateVision food recognition showing the pasta photograph and detected ingredients](docs/screenshots/food-recognition.png)
+
+**2. SAM 3 segmentation** — The coloured regions show where SAM 3 found food. It found several toppings here, but **did not produce a usable mask for the penne pasta**. This is one of the limitations I ran into with mixed meals.
+
+![PlateVision SAM 3 segmentation overlays on the pasta dish](docs/screenshots/segmentation.png)
+
+**3. Nutrition calculation** — Once USDA records and portion weights are selected, the app calculates calories and macros. These are **estimates**, not measured nutritional values. In this example, the generic *herbs* label was matched to rosemary, which also shows why reviewing USDA matches is important.
+
+![PlateVision nutrition summary, estimated macros, and food-by-food USDA records](docs/screenshots/nutrition-results.png)
+
 ## How the app is set up
 
 ```text
